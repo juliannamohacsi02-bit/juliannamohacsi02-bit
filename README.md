@@ -11,7 +11,7 @@
 
 - 👨‍💻 I know tools such as Postman, Jira or Confluence
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: julianna.mohacsi02@gmail.com</h3>
 <p align="left">
 </p>
 
