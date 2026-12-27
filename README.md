@@ -17,4 +17,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=juliannamohacsi02-bit&show_icons=true&locale=en&layout=compact" alt="juliannamohacsi02-bit" /></p>
 
-<p>&nbsp;<align="center" src="https://github-readme-stats.vercel.app/api?username=juliannamohacsi02-bit&show_icons=true&locale=en" alt="juliannamohacsi02-bit" /></p>
+juliannamohacsi02-bit
