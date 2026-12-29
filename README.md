@@ -5,7 +5,7 @@
 
 - 📄 I'm intrestesd in **Automation Testing, AI Testing**
 
-- 👨‍💻 I know tools such as Postman, Jira or Confluence
+- 👨‍💻 I know tools such as Postman, Jira, Confluence or MySQL.
 
 <h3 align="left">Connect with me: julianna.mohacsi02@gmail.com</h3>
 <p align="left">
